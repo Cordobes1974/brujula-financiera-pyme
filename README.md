@@ -1,2 +1,1 @@
-# brujula-financiera-pyme
-Análisis de enfoque financiero del Mercado Argentino
+# Brújula de Mora Temprana - BANCOR
